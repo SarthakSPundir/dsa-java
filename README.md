@@ -6,3 +6,4 @@ Daily problem-solving log, organised by pattern. Each file lists approach and co
 | 1 | Two Sum | Hashing | Easy |
 | 217 | Contains Duplicate | Hashing | Easy |
 | 242 | Valid Anagram | Hashing / Counting | Easy |
+| 121 | Best Time to Buy and Sell Stocks | Sliding Window | Easy |
