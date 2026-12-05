@@ -10,3 +10,6 @@ Daily problem-solving log, organised by pattern. Each file lists approach and co
 | 49 | Group Anagrams | Hashing | Medium |
 | 238 | Product Of Array Except Self | Hashing | Medium |
 | 129 | Longest Consecutive Sequence | Hashing | Medium |
+| 347 | Top K Frequent | Hashing | Medium |
+| 125 | Valid Palindrome | Two Pointers | Easy |
+| 169 | Majority Element | Hashing | Easy |
