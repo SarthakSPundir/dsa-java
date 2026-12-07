@@ -13,3 +13,4 @@ Daily problem-solving log, organised by pattern. Each file lists approach and co
 | 347 | Top K Frequent | Hashing | Medium |
 | 125 | Valid Palindrome | Two Pointers | Easy |
 | 169 | Majority Element | Hashing | Easy |
+| 15 | Three Sum | Two Pointers | Medium |
