@@ -14,3 +14,8 @@ Daily problem-solving log, organised by pattern. Each file lists approach and co
 | 125 | Valid Palindrome | Two Pointers | Easy |
 | 169 | Majority Element | Hashing | Easy |
 | 15 | Three Sum | Two Pointers | Medium |
+| 3 | Longest Substring Without Repeating Character | Sliding Window | Medium |
+| 567 | Permutation In String | Sliding Window | Medium |
+| 11 | Container with Most Water | Two Pointers | Medium |
+| 209 | Minimum Size Subarray Sum | Two Pointers | Medium |
+| 26 | Remove Duplicates From Sorted Arrray | Two Pointers | Medium
