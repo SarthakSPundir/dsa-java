@@ -18,4 +18,7 @@ Daily problem-solving log, organised by pattern. Each file lists approach and co
 | 567 | Permutation In String | Sliding Window | Medium |
 | 11 | Container with Most Water | Two Pointers | Medium |
 | 209 | Minimum Size Subarray Sum | Two Pointers | Medium |
-| 26 | Remove Duplicates From Sorted Arrray | Two Pointers | Medium
+| 26 | Remove Duplicates From Sorted Arrray | Two Pointers | Medium |
+| 704 | Binary Search | Binary Search | Easy |
+| 35 | Search Insert Position | Binary Search | Easy |
+| 74 | Search a 2D Matrix | Binary Search | Medium |
